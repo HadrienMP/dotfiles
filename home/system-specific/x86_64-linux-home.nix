@@ -14,7 +14,7 @@
     inkscape
     insomnia
     kooha
-    libreoffice-fresh
+    libreoffice-stable
     proton-vpn
     pulseaudio
     pulseaudio-ctl
@@ -24,5 +24,7 @@
   ];
 
 
-  programs.ssh.matchBlocks."*".extraOptions.IdentityAgent = "~/.1password/agent.sock";
+  programs.ssh.settings."*" = {
+    IdentityAgent = "~/.1password/agent.sock";
+  };
 }
