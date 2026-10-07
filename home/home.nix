@@ -46,6 +46,7 @@
 
   home.shellAliases = {
     ll = "lsd -alh";
+    ssh = "kitty +kitten ssh";
   };
 
   services.colima = {
