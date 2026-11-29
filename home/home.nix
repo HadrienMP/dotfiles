@@ -34,6 +34,7 @@
     termshot
     tldr
     vscode
+    wine64
     xclip
     yt-dlp
     zapzap #whatsapp client
