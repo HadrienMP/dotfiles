@@ -26,6 +26,7 @@
     mob # Mob.sh
     nerd-fonts._0xproto
     nerd-fonts.fira-mono
+    notesnook
     oh-my-fish
     pom
     slack
